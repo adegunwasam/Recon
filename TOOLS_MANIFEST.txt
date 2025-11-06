@@ -1,0 +1,7 @@
+Recon Tools Manifest (seed)
+- system: git, curl, wget, jq, nmap, masscan
+- python: theHarvester (pip)
+- go: subfinder, amass, httpx, dnsx, naabu, nuclei, gau, chaos
+Notes:
+- Add $GOPATH/bin and ~/.local/bin to PATH
+- Run tools/setup_tools.sh to populate this directory/install binaries
